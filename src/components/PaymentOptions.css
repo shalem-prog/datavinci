@@ -1,0 +1,148 @@
+.payment {
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+
+.payment .size p,
+.payment .quantity p {
+  font-size: 1.6vh;
+  font-weight: 600;
+  margin: 0;
+}
+
+
+.payment .payment-box {
+  background-color: #f2f2f2;
+  border-radius: 2vh;
+  margin-top: 2vh;
+  display: flex;
+  flex-direction: column;
+  padding: 2vh;
+  gap: 1vh;
+  width: 100%;
+  max-width: 38vw;
+}
+
+.payment .payment-buttons {
+  display: flex;
+  gap: 2vw;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+
+.payment button {
+  height: 10vh;
+  min-width: 17vw;
+  font-weight: 600;
+  border-radius: 6vh;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5vh;
+}
+
+
+.payment .btn-onetime {
+  background-color: #f1b434;
+  color: #ffffff;
+}
+
+
+.payment .btn-subscribe {
+  background-color: #ffffff;
+  color: #313131;
+  border: 0.5px solid #f1b434;
+}
+
+
+.payment .payment-box p {
+  font-size: 1.4vh;
+  margin: 1vh 0 0 0;
+  text-align: left;
+}
+
+.payment .quantity {
+  margin-top: 4vh;
+}
+
+.payment .quantity-box {
+  border-radius: 2vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 38vw;
+}
+
+.payment .quantity-buttons {
+  display: flex;
+  gap: 2vw;
+}
+
+
+.payment .btn-qty {
+  background-color: #f1b434;
+  height: 6vh;
+  min-width: 10vw;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 3vh;
+  border: none;
+  cursor: pointer;
+}
+
+.payment .btn-cart {
+  background-color: #313131;
+  color: #ffffff;
+  height: 6vh;
+  min-width: 16vw;
+  border-radius: 3vh;
+  border: 0.5px solid #f1b434;
+  cursor: pointer;
+  font-weight: normal;
+}
+
+
+@media (max-width: 767px) {
+  .payment .payment-box,
+  .payment .quantity-box {
+    max-width: 100%;
+  }
+
+  .payment .payment-buttons {
+    flex-direction: column;
+    gap: 1vh;
+  }
+
+  .payment button {
+    width: 100%;
+    height: auto;
+    padding: 1.5vh 0;
+  }
+
+  .payment .quantity-buttons {
+    flex-direction: column;
+    gap: 1vh;
+  }
+
+  .payment .btn-qty,
+  .payment .btn-cart {
+    width: 100%;
+    height: auto;
+    padding: 1.5vh 0;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .payment .payment-box,
+  .payment .quantity-box {
+    max-width: 38vw;
+  }
+}

@@ -1,0 +1,122 @@
+.bundle {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 1.6vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+
+.bundle img.bundle-img {
+  width: 65vw;
+  /* border:2px solid red; */
+  height: auto;
+  margin-top: 2vh;
+  display: block;
+  
+}
+
+
+.bundle .rewards {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+.bundle .rewards img {
+  width: 3vh;
+  height: 3vh;
+}
+
+
+.bundle .delivery {
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid #ddd;
+  padding-top: 1vh;
+}
+
+
+.bundle .afterpay {
+  border-top: 2px solid #ddd;
+  padding-top: 1vh;
+}
+
+.bundle .afterpay img {
+  height: 2vh;
+  margin-left: 0.5vw;
+}
+
+
+.bundle .umf {
+  border-top: 2px solid #ddd;
+  padding-top: 1vh;
+}
+
+.bundle .umf-options {
+  display: flex;
+  gap: 2vw;
+  flex-wrap: wrap;
+}
+
+.bundle .umf-options span {
+  padding: 0.5vh 1vw;
+}
+
+.bundle .umf-options span.active {
+  border-bottom: 2px solid purple;
+  font-weight: 600;
+}
+
+
+.bundle .taste {
+  border-top: 2px solid #ddd;
+  padding-top: 1vh;
+}
+
+.bundle .taste-header {
+  margin: 0 0 1vh;
+}
+
+.bundle .taste-labels {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bundle .taste input[type="range"] {
+  width: 100%;
+  margin-top: 1vh;
+  appearance: none;
+  height: 2px;
+  background: #000;
+  border-radius: 2px;
+  outline: none;
+}
+
+
+@media (max-width: 767px) {
+  .bundle img.bundle-img {
+    width: 100%;
+  }
+
+  .bundle .delivery {
+    flex-direction: column;
+    gap: 1vh;
+  }
+
+  .bundle .rewards {
+    gap: 2vw;
+    font-size: 1.4vh;
+  }
+
+  .bundle .umf-options {
+    gap: 1vh;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .bundle img.bundle-img {
+    width: 40vw;
+  }
+}

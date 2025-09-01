@@ -1,0 +1,39 @@
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  padding: 2vh 4vw;
+  gap: 2vh;
+}
+
+.left,
+.center {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .main {
+    flex-direction: row;
+    gap: 3vw;
+  }
+
+  .left {
+    width: 40%;
+  }
+
+  .center {
+    width: 60%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main {
+    padding: 4vh 8vw;
+  }
+}

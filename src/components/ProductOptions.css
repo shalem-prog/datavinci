@@ -1,0 +1,22 @@
+.variant-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1vw; 
+  justify-items: center;
+  align-items: center;
+  margin-top: 2vh;
+}
+
+.variant-row img {
+  width: 10vw;
+  /* border:2px solid red; */
+  height: 18vh;
+  object-fit: contain;
+  border-radius: 1vh;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.variant-row img:hover {
+  transform: scale(1.05);
+}
